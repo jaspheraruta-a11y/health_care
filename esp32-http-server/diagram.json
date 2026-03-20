@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "author": "Healthcare IoT",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-esp32-devkit-v1", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-dht22", "id": "dht", "top": -150, "left": 120, "attrs": {} },
+    { "type": "wokwi-potentiometer", "id": "pot", "top": 150, "left": 120, "attrs": {} }
+  ],
+  "connections": [
+    [ "esp:GND.1", "dht:GND", "black", [ "v0" ] ],
+    [ "esp:3V3", "dht:VCC", "red", [ "v0" ] ],
+    [ "esp:D15", "dht:SDA", "blue", [ "v0" ] ],
+    [ "esp:GND.1", "pot:GND", "black", [ "v0" ] ],
+    [ "esp:3V3", "pot:VCC", "red", [ "v0" ] ],
+    [ "pot:SIG", "esp:D34", "green", [ "v0" ] ]
+  ],
+  "dependencies": {}
+}
